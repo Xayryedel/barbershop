@@ -1,0 +1,209 @@
+:root {
+    --primary-color: #1A1A2E;
+    --secondary-color: #F8F9FA;
+    --accent-color: #D4AF37;
+    --font-title: 'Playfair Display', serif;
+    --font-text: 'Manrope', sans-serif;
+}
+
+body {
+    margin: 0;
+    font-family: var(--font-text);
+    background-color: var(--secondary-color);
+    color: var(--primary-color);
+    transition: background-color 0.3s ease;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--accent-color);
+    transition: background-color 0.3s ease;
+}
+
+header.scroll {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.nav-list {
+    display: flex;
+    list-style: none;
+}
+
+.nav-list li {
+    margin-left: 2rem;
+}
+
+.nav-list a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-image: linear-gradient(135deg, #F8F9FA, #F5F5F0);
+    background-size: cover;
+    background-position: center;
+    color: var(--primary-color);
+}
+
+.hero h1 {
+    font-family: var(--font-title);
+    font-size: 2.5rem;
+    margin: 0;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    margin: 1rem 0;
+}
+
+.hero button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    color: var(--secondary-color);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.service-card {
+    width: calc(33.33% - 1rem);
+    margin: 0.5rem;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-radius: 5px;
+    text-align: center;
+}
+
+.team {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.team-card {
+    width: calc(33.33% - 1rem);
+    margin: 0.5rem;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-radius: 5px;
+    text-align: center;
+}
+
+.gallery {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.gallery-item {
+    width: calc(50% - 1rem);
+    margin: 0.5rem;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.reviews {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.review-card {
+    width: calc(33.33% - 1rem);
+    margin: 0.5rem;
+    padding: 1rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border-radius: 5px;
+    text-align: center;
+}
+
+.review-card .rating {
+    font-size: 2rem;
+    color: var(--accent-color);
+}
+
+.booking {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 2rem 0;
+}
+
+.booking h2 {
+    text-align: center;
+}
+
+.booking form {
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.booking input, .booking textarea {
+    margin-bottom: 1rem;
+    padding: 0.8rem;
+    font-size: 1rem;
+    border: 1px solid var(--primary-color);
+    border-radius: 5px;
+}
+
+.booking button {
+    padding: 0.8rem 1.5rem;
+    font-size: 1rem;
+    color: var(--secondary-color);
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.booking button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    text-align: center;
+}
+
+footer .contacts a {
+    color: var(--secondary-color);
+    text-decoration: none;
+}
+
+footer .contacts a:hover {
+    text-decoration: underline;
+}
